@@ -10,11 +10,11 @@ public class gradeStatistics {
 		float maximum = 0;
 		
 		for (int i = 1; i <= 10; i++) {
-			System.out.println("You have " + (i - 1) + " out of 10 grades submitted. Please enter a grade value");
+			System.out.println("You have " + (i - 1) + " out of 10 grades submitted. Please enter a grade value.");
 			temp = scnr.nextFloat();
 			
 			while(temp < 0) {
-				System.out.println("Invalid grade input. Please enter a grade");
+				System.out.println("Invalid grade input. Please enter a grade.");
 				temp = scnr.nextFloat();
 			}
 			total = total + temp;
@@ -30,7 +30,7 @@ public class gradeStatistics {
 			}
 			
 		}
-		System.out.println("All grades have been submitted, the following data has been "
+		System.out.println("All grades have been submitted. The following data has been "
 				+ "calculated based on grades entered:");
 		System.out.println("Average: " + (total/10));
 		System.out.println("Maximum: " + maximum);
